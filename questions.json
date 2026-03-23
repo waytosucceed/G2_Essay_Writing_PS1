@@ -1,0 +1,59 @@
+{
+  "heading": "G2_Essay writing",
+  "topics": [
+    {
+      "heading": "Essay writing",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": "What does the word loyal mean?",
+    "options": [
+      { "text": "Likes to play" },
+      { "text": "Faithful and always standing by someone" },
+      { "text": "Very fast" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": "Which sentence best shows someone \"obedient\"?",
+    "options": [
+      { "text": "The dog followed the command to sit." },
+      { "text": "The boy ran away from school." },
+      { "text": "The child shouted loudly." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 3,
+    "question": "What does it mean to guide someone?",
+    "options": [
+      { "text": "To race with them" },
+      { "text": "To show the way or help someone move safely" },
+      { "text": "To argue with them" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 4,
+    "question": "The teacher asked the students to act out the story.<br> What should they do?",
+    "options": [
+      { "text": "Read it silently" },
+      { "text": "Draw pictures" },
+      { "text": "Show the story using actions" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 5,
+    "question": "Choose the correct phrasal verb:<br> \"The machine began to ______, so it stopped working.\"",
+    "options": [
+      { "text": "act out" },
+      { "text": "act up" }
+    ],
+    "answer": 1
+  }
+]
+    }
+  ]
+}
